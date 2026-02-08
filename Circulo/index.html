@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Círculo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <h2>Área y Circunferencia</h2>
+            <p>Ingresa el radio del círculo</p>
+
+            <form action="calculo.php" method="POST">
+                <div class="input-group">
+                    <input type="number" name="radio" step="any" placeholder="Radio (r)" required>
+                </div>
+                <button type="submit" class="btn-calcular">Calcular Círculo</button>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>

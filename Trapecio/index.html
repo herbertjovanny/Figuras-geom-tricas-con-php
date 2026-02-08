@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Trapecio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <h2>Área y Perímetro</h2>
+            <p>Datos del Trapecio</p>
+
+            <form action="calculo.php" method="POST">
+                <div class="input-group">
+                    <input type="number" name="B_mayor" step="any" placeholder="Base Mayor (B)" required>
+                    <input type="number" name="b_menor" step="any" placeholder="Base menor (b)" required>
+                    <input type="number" name="altura" step="any" placeholder="Altura (h)" required>
+                    <input type="number" name="lado_c" step="any" placeholder="Lado lateral 1" required>
+                    <input type="number" name="lado_d" step="any" placeholder="Lado lateral 2" required>
+                </div>
+                <button type="submit" class="btn-calcular">Calcular Trapecio</button>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>

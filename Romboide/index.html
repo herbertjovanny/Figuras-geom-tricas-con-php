@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Romboide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <h2>Área y Perímetro</h2>
+            <p>Datos del Romboide (Paralelogramo)</p>
+
+            <form action="calculo.php" method="POST">
+                <div class="input-group">
+                    <input type="number" name="base" step="any" placeholder="Base (b)" required>
+                    <input type="number" name="altura" step="any" placeholder="Altura (h)" required>
+                    <input type="number" name="lado" step="any" placeholder="Lado lateral (a)" required>
+                </div>
+                <button type="submit" class="btn-calcular">Calcular Romboide</button>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>

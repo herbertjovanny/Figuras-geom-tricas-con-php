@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Polígono Regular</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <h2>Polígono Regular</h2>
+            <p>Ingresa los datos para el cálculo</p>
+
+            <form action="calculo.php" method="POST">
+                <div class="input-group">
+                    <input type="number" name="num_lados" min="3" placeholder="Número de lados (n)" required>
+                    <input type="number" name="longitud_lado" step="any" placeholder="Longitud del lado (L)" required>
+                    <input type="number" name="apotema" step="any" placeholder="Apotema (ap)" required>
+                </div>
+                <button type="submit" class="btn-calcular">Calcular Polígono</button>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>
